@@ -52,6 +52,5 @@ class LoginSerializer(serializers.Serializer):
             "refresh": str(tokens),
             "role": user.role
         }
-
 class GoogleLoginSerializer(serializers.Serializer):
-    email = serializers.EmailField()
+    token = serializers.CharField()
